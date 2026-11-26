@@ -1,0 +1,22 @@
+{
+  "synthetic_rows": 500000,
+  "segments": 16,
+  "models_tested": [
+    "SeasonalNaive",
+    "ETS",
+    "SARIMA",
+    "RandomForest",
+    "Prophet (optional skipped; not installed)"
+  ],
+  "selected_model_counts": {
+    "RandomForest": 9,
+    "ETS": 4,
+    "SeasonalNaive": 3
+  },
+  "selected_mean_rolling_mape_pct": 8.04,
+  "selected_mean_bias_pct": 0.12,
+  "segments_selected_model_beats_seasonal_naive_pct": 81.25,
+  "success_target_70pct_segments_demo": true,
+  "overall_mape_under_15_demo": true,
+  "evaluation_note": "Rolling-origin backtest mean, not a separate untouched holdout; results synthetic and not transferable to real clinics."
+}
